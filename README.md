@@ -24,7 +24,7 @@
 
 <p align="center">
   <strong>Research in Affective Computing:</strong><br/>
-  Emotional Speech Synthesis • Conversational Speech Synthesis • Full Duplex Speech-to-Speech • Emotion Recognition <br/>• Emotional Voice Conversion • Multimodal Affective Modeling
+  Full-Duplex Speech-to-Speech · Conversational Speech Synthesis · Text-to-Speech · Emotion Recognition · Voice Conversion · Multimodal Affective Modeling
 </p>
 
 <p align="center">
@@ -45,17 +45,24 @@
   - GPA: 4.40 / 4.50
 
 ## 💻 Research Projects
-#### 1. Development of interjection utterances for natural speech synthesis
-   - Institution: Samsung Research, Korea
-   - Duration: May. 2024 ~ Dec. 2024
 
-#### 2. Cross-speaker controllable emotion transfer TTS (Voltron)
+#### Full Duplex Speech-to-Speech Conversational AI
+   - Institution: NVIDIA Research, Taiwan
+   - Duration: Nov. 2026 ~ Present
+   - Mentor: [Sung-Feng Huang](https://research.nvidia.com/labs/twn/author/sung-feng-huang/)
+
+#### Full Duplex Speech-to-Speech Conversational AI
+   - Institution: Murf AI, USA
+   - Duration: Oct. 2025 ~ Oct. 2026
+   - Mentor: [Max Morrison](https://www.maxrmorrison.com/)
+
+#### Cross-speaker controllable emotion transfer TTS (Voltron)
    - Institution: Thomas Crown, USA
    - Duration: Sep. 2025 - Oct. 2025
 
-#### 3. Full Duplex Speech-to-Speech Conversational AI
-   - Institution: Murf AI, USA
-   - Duration: Oct. 2025 ~ Oct. 2026
+#### Development of interjection utterances for natural speech synthesis
+   - Institution: Samsung Research, Korea
+   - Duration: May. 2024 ~ Dec. 2024
 
 
 ## 💼 Employment History
@@ -121,6 +128,7 @@
 
 - **Reviewer**
   - Transactions on Affective Computing (TAFFC)
+  - International Conference on Machine Learning (ICML)
   - Conference on Neural Information Processing System (NeurIPS)
   - Conference on International Conference on Learning Representations (ICLR)
   - IEEE International Conference on Acoustics Speech and Signal Processing (ICASSP)
