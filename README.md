@@ -37,7 +37,7 @@
 ## 🎓 Education
 
 - **[Sep. 2022 - Present] Korea University, Seoul, South Korea.**
-  - Integrated M.S.&Ph.D. in Artificial Intelligence in [Pattern Recognition & Machine Learning Lab](http://ibi.korea.ac.kr/sub2_1.php?code=LSW), under the supervision of Seong-Whan Lee.
+  - Integrated M.S.&Ph.D. in Artificial Intelligence in [Pattern Recognition & Machine Learning Lab](https://pr.korea.ac.kr/), under the supervision of Seong-Whan Lee.
   - GPA: 4.19 / 4.50
   
 - **[Mar. 2016 – Jul. 2022] Hanyang University, Ansan, South Korea.**
